@@ -145,7 +145,7 @@
     },
     "orionconseil": {
       "title": "Orion Conseil",
-      "description": "A consulting firm specializing in business strategy, accounting, and research services. The design was mostly driven by the client, and I didn't have much to say in it. The site showcases their expertise in strategic consulting, financial compliance, and data-driven insights, featuring a modern design that reflects their commitment to excellence, ethics, and innovation.",
+      "description": "Website for Orion Conseil, a consulting firm specializing in business strategy, accounting and research services. Built around the client's own design vision, it presents their expertise in strategic consulting, financial compliance and data-driven insights, with detailed service sections, client testimonials and contact forms.",
       "challenges": "The most challenging thing I faced was to meet the client's idea and deliver its expectations.",
       "solution": "Successfully implemented the client's design vision by building a responsive Next.js application with clean navigation, detailed service sections, client testimonials, and integrated contact forms, ensuring the final product aligned perfectly with their expectations and provided an engaging user experience."
     },
@@ -157,7 +157,7 @@
     },
     "confort-plus-65": {
       "title": "Confort Plus 65",
-      "description": "This was my first professional website for Confort Plus 65, a dedicated home care service provider for seniors aged 65 and older. This project marked my entry into web development, creating an informative online platform that highlights their personalized care services, including daily activities assistance, domestic help, and support for cognitive difficulties, enabling families to access compassionate senior care information.",
+      "description": "Website for Confort Plus 65, a home care provider for seniors aged 65 and older, offering daily assistance, domestic help and cognitive support. It gives families clear information about personalized senior care, backed by a database and secure JWT login so the team can manage its services.",
       "challenges": "As my inaugural fullstack web development project, the primary challenges involved learning to build with Next.js, integrating a database for data management, and implementing JWT authentication for secure user access, while adhering to the client's design vision and ensuring the site effectively communicated Confort Plus 65's mission.",
       "solution": "Successfully built a responsive Next.js application with database integration and JWT authentication, delivering a functional online platform that allows Confort Plus 65 to manage services and connect with families securely."
     },
@@ -181,7 +181,7 @@
     },
     "progix": {
       "title": "Progix",
-      "description": "The Montreal-based software development agency where I worked. The site showcases our expertise in web and mobile development, AI, blockchain, and business systems, highlighting our team's capabilities and successful projects to attract potential clients.",
+      "description": "Website for Progix, a Montreal software development agency, with detailed service pages, team profiles and case studies. It presents the agency's work in web and mobile development, AI, blockchain and business systems to attract potential clients. I worked at Progix as a full stack developer.",
       "challenges": "Creating a professional website that represents the agency's diverse services and technical expertise while maintaining a modern, engaging design.",
       "solution": "Built a responsive Next.js website with detailed service sections, team profiles, case studies, and contact forms, effectively positioning Progix as a leading software development partner."
     },

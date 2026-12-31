@@ -145,7 +145,7 @@
     },
     "orionconseil": {
       "title": "Orion Conseil",
-      "description": "Un cabinet de conseil spécialisé dans la stratégie d'affaires, la comptabilité et les services de recherche. Le design était principalement dirigé par le client, et je n'avais pas beaucoup à dire. Le site présente leur expertise en conseil stratégique, conformité financière et insights basés sur les données, avec un design moderne qui reflète leur engagement envers l'excellence, l'éthique et l'innovation.",
+      "description": "Site web d'Orion Conseil, un cabinet de conseil spécialisé en stratégie d'affaires, comptabilité et services de recherche. Construit autour de la vision de design du client, il présente leur expertise en conseil stratégique, conformité financière et analyse de données, avec des sections de services détaillées, des témoignages clients et des formulaires de contact.",
       "challenges": "La chose la plus difficile à laquelle j'ai été confronté était de répondre à l'idée du client et de livrer ses attentes.",
       "solution": "Implémenté avec succès la vision de design du client en construisant une application Next.js responsive avec une navigation propre, des sections de services détaillées, des témoignages clients et des formulaires de contact intégrés, assurant que le produit final s'alignait parfaitement avec leurs attentes et fournissait une expérience utilisateur engageante."
     },
@@ -157,7 +157,7 @@
     },
     "confort-plus-65": {
       "title": "Confort Plus 65",
-      "description": "C'était mon premier site web professionnel pour Confort Plus 65, un fournisseur de services de soins à domicile dédié aux personnes âgées de 65 ans et plus. Ce projet a marqué mon entrée dans le développement web, créant une plateforme en ligne informative qui met en avant leurs services de soins personnalisés, incluant l'assistance aux activités quotidiennes, l'aide domestique et le soutien pour les difficultés cognitives, permettant aux familles d'accéder à des informations sur les soins aux personnes âgées compatissants.",
+      "description": "Site web de Confort Plus 65, un service de soins à domicile pour les personnes de 65 ans et plus : assistance quotidienne, aide domestique et soutien cognitif. Il offre aux familles une information claire sur les soins personnalisés aux aînés, avec une base de données et une connexion JWT sécurisée pour que l'équipe puisse gérer ses services.",
       "challenges": "En tant que projet inaugural de développement web fullstack, les défis principaux impliquaient d'apprendre à construire avec Next.js, d'intégrer une base de données pour la gestion des données, et d'implémenter l'authentification JWT pour un accès sécurisé, tout en adhérant à la vision du client et en assurant que le site communiquait efficacement la mission de Confort Plus 65.",
       "solution": "Construit avec succès une application Next.js responsive avec intégration de base de données et authentification JWT, livrant une plateforme en ligne fonctionnelle qui permet à Confort Plus 65 de gérer les services et de se connecter avec les familles en toute sécurité."
     },
@@ -181,7 +181,7 @@
     },
     "progix": {
       "title": "Progix",
-      "description": "L'agence de développement logiciel basée à Montréal où j'ai travaillé. Le site présente notre expertise en développement web et mobile, IA, blockchain et systèmes d'affaires, mettant en avant les capacités de notre équipe et les projets réussis pour attirer les clients potentiels.",
+      "description": "Site web de Progix, une agence de développement logiciel à Montréal, avec des pages de services détaillées, des profils d'équipe et des études de cas. Il présente le travail de l'agence en développement web et mobile, IA, blockchain et systèmes d'affaires pour attirer de nouveaux clients. J'ai travaillé chez Progix comme développeur full stack.",
       "challenges": "Créer un site web professionnel qui représente les services diversifiés et l'expertise technique de l'agence tout en maintenant un design moderne et engageant.",
       "solution": "Construit un site web Next.js responsive avec des sections de services détaillées, des profils d'équipe, des études de cas et des formulaires de contact, positionnant efficacement Progix comme un partenaire de développement logiciel de premier plan."
     },
