@@ -40,6 +40,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Mohamed Deneche" }],
   creator: "Mohamed Deneche",
+  verification: {
+    google: "QQe3fnb7mtHNJ2bsboV6uq7CPAsnM7lG9-we56n1lhg",
+  },
   icons: {
     icon: [
       { url: "/Logo.png", sizes: "any" },
