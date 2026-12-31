@@ -8,6 +8,8 @@ import { I18nProvider } from "@/i18n/I18nProvider";
 import en from "@/messages/en.json";
 import fr from "@/messages/fr.json";
 import LoadingWrapper from "@/components/ui/LoadingWrapper";
+import JsonLd from "@/components/seo/JsonLd";
+import { PERSON_ID, SITE_URL, absoluteUrl, shareImage } from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,7 +22,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mohamed.deneche.me/"), // Replace with your actual domain
+  metadataBase: new URL(SITE_URL),
   title: "Mohamed Deneche | Full-Stack & Mobile Developer Portfolio",
   description:
     "Explore the portfolio of Mohamed Deneche, a passionate full-stack and mobile developer specializing in modern web technologies, mobile apps, innovative projects, and creative solutions.",
@@ -53,24 +55,53 @@ export const metadata: Metadata = {
       "Explore the portfolio of Mohamed Deneche, a passionate full-stack and mobile developer specializing in modern web technologies and mobile apps.",
     type: "website",
     locale: "en_US",
-    images: [
-      {
-        url: "/LinkPreviewImage.png",
-        secureUrl: "/LinkPreviewImage.png",
-        width: 1200,
-        height: 630,
-        alt: "Mohamed Deneche - Full-Stack & Mobile Developer Portfolio",
-        type: "image/png",
-      },
-    ],
+    images: [shareImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "Mohamed Deneche | Full-Stack & Mobile Developer Portfolio",
     description:
       "Explore the portfolio of Mohamed Deneche, a passionate full-stack and mobile developer specializing in modern web technologies and mobile apps.",
-    images: ["/LinkPreviewImage.png"],
+    images: [shareImage.url],
   },
+};
+
+const siteJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": PERSON_ID,
+      name: "Mohamed Deneche",
+      url: SITE_URL,
+      image: absoluteUrl("/Myself.png"),
+      jobTitle: en.about.role,
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "University Badji Mokhtar, Annaba",
+      },
+      knowsAbout: [
+        "Web development",
+        "Mobile development",
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "MongoDB",
+      ],
+      sameAs: [
+        "https://www.linkedin.com/in/mohamed-deneche/",
+        "https://github.com/mohameddn988",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: "Mohamed Deneche",
+      url: SITE_URL,
+      author: { "@id": PERSON_ID },
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -83,6 +114,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-primary text-secondary`}
       >
+        <JsonLd data={siteJsonLd} />
         <I18nProvider initialLanguage="en" messages={{ en, fr }}>
           <LoadingWrapper>
             <CustomCursor />
